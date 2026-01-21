@@ -1,0 +1,45 @@
+system:
+  name: "Research Mentor Platform"
+  version: "0.1.0"
+  environment: "development"
+
+# Paper Difficulty Levels
+difficulty_levels:
+  beginner: [1, 2, 3]
+  intermediate: [4, 5, 6, 7]
+  advanced: [8, 9, 10]
+
+# Grading Weights
+grading:
+  theory: 0.4
+  code: 0.4
+  experiments: 0.2
+
+user_profile_options:
+  targets:
+    - "PhD-ready"
+    - "Industry-Research"
+    - "Self-Learning"
+  depth_modes:
+    - "deep"
+    - "broad"
+    - "hybrid"
+  math_levels:
+    - "basic"
+    - "intermediate"
+    - "advanced"
+  frequency_modes:
+    - "completion-based"
+    - "every_n_days"
+
+topics:
+  - "attention_mechanisms"
+  - "transformers"
+  - "graph_neural_networks"
+  - "reinforcement_learning"
+  - "optimization"
+  - "control_theory"
+  - "robotics"
+  - "computer_vision"
+  - "nlp"
+  - "generative_models"
